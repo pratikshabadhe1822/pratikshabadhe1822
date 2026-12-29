@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm a Computer Engineering Graduate!
+# 👋 Hi there! I'm Pratiksha Badhe
 
 ### 💻 Aspiring Java Backend Developer | Java Enthusiast | Tech Explorer
 
